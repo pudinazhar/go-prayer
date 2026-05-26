@@ -32,6 +32,41 @@ Maghrib : 17:43
 Isha    : 18:57
 ```
 
+## Penambahan API.
+Run
+```
+go run ./cmd/api
+```
+
+Docker
+```
+docker compose up --build
+```
+```
+docker compose up -d
+```
+
+Endpoint Hari Ini
+```
+http://localhost:8087/api/v1/prayer/today
+```
+
+Output
+```
+{
+  "fajr": "04:33",
+  "sunrise": "05:55",
+  "dhuhr": "11:49",
+  "asr": "15:11",
+  "maghrib": "17:43",
+  "isha": "19:13"
+}
+```
+Endpoint Bulan Ini
+```
+http://localhost:8087/api/v1/prayer/month
+```
+
 ## Hubungi Saya
 - https://t.me/pudin_ira
 - https://instagram.com/pudin.ira
