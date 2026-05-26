@@ -27,9 +27,9 @@ Fajr    : 04:33
 Sunrise : 05:55
 Duha    : 06:15
 Dhuhr   : 11:49
-Asr     : 20:03
+Asr     : 15:11
 Maghrib : 17:43
-Isha    : 18:57
+Isha    : 19:13
 ```
 
 ## Penambahan API.
